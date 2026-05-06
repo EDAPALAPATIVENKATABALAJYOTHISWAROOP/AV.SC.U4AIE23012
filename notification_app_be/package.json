@@ -1,0 +1,10 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "description": "Affordmed Campus Hiring Stage 1 Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
